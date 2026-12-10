@@ -1,0 +1,34 @@
+{
+  "site": "https://wire.suppliers.id",
+  "generated": "2026-12-10",
+  "urls": [
+    {
+      "url": "/berita/",
+      "score": 80
+    },
+    {
+      "url": "/category/uncategorized/",
+      "score": 80
+    },
+    {
+      "url": "/faq/",
+      "score": 87
+    },
+    {
+      "url": "/gallery/",
+      "score": 82
+    },
+    {
+      "url": "/kontak-kami/",
+      "score": 82
+    },
+    {
+      "url": "/produk/",
+      "score": 87
+    },
+    {
+      "url": "/tentang-kami/",
+      "score": 87
+    }
+  ]
+}

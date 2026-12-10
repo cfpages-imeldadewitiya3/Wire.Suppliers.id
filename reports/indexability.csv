@@ -1,0 +1,11 @@
+url,rel,score,verdict,failing
+/,index.html,80,NOT-INDEXABLE,canonical;sitemap;title
+/berita/,berita/index.html,80,WORTHY,sitemap;word_count;title;meta_description;images_alt
+/category/uncategorized/,category/uncategorized/index.html,80,WORTHY,sitemap;word_count;title;meta_description;images_alt
+/faq/,faq/index.html,87,WORTHY,sitemap;title;meta_description
+/gallery/,gallery/index.html,82,WORTHY,sitemap;word_count;title;meta_description
+/hello-world,hello-world.html,66,FIX-FIRST,sitemap;indegree;click_depth;word_count;title;images_alt
+/kontak-kami/,kontak-kami/index.html,82,WORTHY,sitemap;word_count;title;meta_description
+/produk/,produk/index.html,87,WORTHY,sitemap;title;meta_description
+/tentang-kami/,tentang-kami/index.html,87,WORTHY,sitemap;title;meta_description
+/wp-content/uploads/wpforms/cache/,wp-content/uploads/wpforms/cache/index.html,52,NOT-INDEXABLE,canonical;sitemap;indegree;click_depth;word_count;title;meta_description;structured_data
